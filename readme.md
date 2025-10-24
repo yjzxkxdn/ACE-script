@@ -13,7 +13,7 @@ ACE_script 是一套面向 ACE Studio 的 Python 自动化脚本工具库，旨�
 安装依赖后，直接导入即可使用：
 
 ```python
-from ace_script import *
+from ACE_script import *
 ```
 
 ## 示例：创建一个上行音阶
@@ -45,11 +45,12 @@ def main():
     # 添加到项目
     sequence.set_to_project()
     print("音符序列添加完成！")
-if name== "main":
+if name == "main":
     main()
 ```
 
 ## 文档
 还没写完，敬请期待！
+
 
 
