@@ -10,6 +10,7 @@ ACE_script 是一套面向 ACE Studio 的 Python 自动化脚本工具库，旨�
 
 ## 🚀 快速开始
 
+首先打开ACE的MCP服务  
 安装依赖后，直接导入即可使用：
 
 ```python
@@ -51,6 +52,7 @@ if name == "main":
 
 ## 文档
 还没写完，敬请期待！
+
 
 
 
